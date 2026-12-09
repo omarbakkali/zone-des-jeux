@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>ZONE DE JEUX — Play beyond limits</title>
+<meta name="description" content="Découvrez Zone de Jeux, un prototype portfolio gaming avec catalogue, panier et checkout simulé.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zone de Jeux — Votre univers gaming">
+<meta property="og:description" content="Découvrez le prototype portfolio Zone de Jeux : catalogue gaming et checkout simulé.">
+<meta property="og:image" content="og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06070b">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add("anim");</script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<div class="preloader" id="preloader" aria-hidden="true"><div class="preloader-logo"><span>ZONE</span> <span><b>DE</b></span> <span>JEUX</span></div><div class="preloader-bar"><i></i></div><div class="preloader-count">000</div></div>
+<div id="site-header"></div>
+<main id="main-content">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-space"></div>
+    <div class="hero-ambient" id="ambient" aria-hidden="true"></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-kicker"><i></i> YOUR GAMING UNIVERSE</div>
+        <h1 class="hero-title"><span class="ln"><span>Discover</span></span><span class="ln"><span>your next</span></span><span class="ln"><span class="hl">game.</span></span></h1>
+        <p class="hero-desc">Une expérience gaming immersive. Explore les meilleurs jeux, découvre de nouveaux univers et trouve ton prochain défi.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg magnetic" href="#catalogue">Explorer les jeux</a>
+          <a class="btn btn-ghost btn-lg magnetic" href="#offres">Voir les offres</a>
+        </div>
+        <div class="hero-metrics">
+          <div><strong><span data-count="13">13</span>+</strong><span>Jeux disponibles</span></div>
+          <div><strong><span data-count="5">5</span></strong><span>Plateformes</span></div>
+          <div><strong>24/7</strong><span>Gaming passion</span></div>
+        </div>
+      </div>
+      <div class="stack-wrap">
+        <div class="stack" id="stack" aria-label="Jeux à découvrir"></div>
+        <div class="stack-ui"><div class="stack-dots" id="stackDots"></div></div>
+      </div>
+    </div>
+    <div class="hero-foot"><span>ZONE DE JEUX • EST. 2026</span><span>SCROLL TO EXPLORE <b>↓</b></span></div>
+  </section>
+
+  <section class="section faq-home" id="faq">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">FAQ</span><h2 class="section-title" style="margin-top:1rem">Vos questions, <em>nos réponses.</em></h2></div></div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Comment ajouter un jeu au panier ?</summary><p>Ouvrez une fiche jeu puis choisissez « Ajouter au panier ». Vous pouvez aussi l’ajouter directement depuis le catalogue.</p></details>
+        <details class="faq-item"><summary>Quels moyens de paiement sont proposés ?</summary><p>Le checkout simule le paiement à la livraison ou le virement bancaire. Aucun paiement réel n’est demandé ou traité.</p></details>
+        <details class="faq-item"><summary>Comment utiliser le code promo ZONE10 ?</summary><p>Saisissez ZONE10 dans le champ code promo pour voir une réduction simulée de 10 %. Ce n’est pas une offre commerciale réelle.</p></details>
+        <details class="faq-item"><summary>Où est enregistré mon panier ?</summary><p>Votre panier est conservé dans le stockage local de votre navigateur. Il reste sur cet appareil et n’est pas synchronisé entre vos appareils.</p></details>
+        <details class="faq-item"><summary>Comment vous contacter ?</summary><p>Le formulaire montre une validation côté serveur mais n’envoie ni n’enregistre les messages. Pour contacter le propriétaire du projet, utilisez l’adresse e-mail indiquée sur la page Contact.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee-row a"><span>Discover</span><span>Play</span><span>Compete</span><span>Repeat</span><span>Discover</span><span>Play</span><span>Compete</span><span>Repeat</span></div>
+    <div class="marquee-row b outline"><span>Action</span><span>RPG</span><span>Sport</span><span>Course</span><span>Action</span><span>RPG</span><span>Sport</span><span>Course</span></div>
+  </section>
+
+  <!-- TENDANCES (scroll horizontal) -->
+  <section class="trend" id="tendances">
+    <div class="trend-pin">
+      <div class="container section-head" style="margin-bottom:0">
+        <div><span class="eyebrow">The worlds everyone talks about</span><h2 class="section-title" style="margin-top:1rem">À la une <em>cette saison.</em></h2></div>
+        <p>Des univers incontournables, prêts à être explorés. Faites défiler pour les découvrir.</p>
+      </div>
+      <div class="trend-track" id="trendTrack"></div>
+      <div class="trend-progress"><i id="trendBar"></i></div>
+    </div>
+  </section>
+
+  <!-- SÉLECTION -->
+  <section class="section" id="selection">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">Curated for players</span><h2 class="section-title" style="margin-top:1rem">La sélection <em>à ne pas manquer.</em></h2></div></div>
+      <div class="showcase">
+        <a class="show-card" href="game.html?id=hogwarts" data-reveal>
+          <img src="assets/img/games/hogwarts-shot.webp" alt="Hogwarts Legacy" loading="lazy"><span class="pill mint">Editor's pick</span>
+          <span class="show-copy"><small>RPG · Aventure</small><strong>Enter a<br>world of magic.</strong><span class="lnk">Découvrir le jeu <i class="arr"></i></span></span>
+        </a>
+        <a class="show-card" href="game.html?id=forza" data-reveal>
+          <img src="assets/img/games/forza-shot.webp" alt="Forza Horizon 5" loading="lazy"><span class="pill">Racing experience</span>
+          <span class="show-copy"><small>Course · Open world</small><strong>Feel the<br>adrenaline.</strong><span class="lnk">Explorer <i class="arr"></i></span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFRES -->
+  <section class="section deals" id="offres">
+    <div class="container deals-layout">
+      <div class="deals-intro">
+        <span class="eyebrow">Limited deals</span>
+        <h2 class="section-title">Les offres <em>du moment.</em></h2>
+        <p>Des prix réduits sur une sélection de jeux. Profitez-en avant la fin de la semaine.</p>
+        <div class="countdown" aria-label="Temps restant">
+          <div class="cd-box"><b id="cdD">00</b><small>Jours</small></div><div class="cd-box"><b id="cdH">00</b><small>Heures</small></div><div class="cd-box"><b id="cdM">00</b><small>Min</small></div><div class="cd-box"><b id="cdS">00</b><small>Sec</small></div>
+        </div>
+        <a class="btn btn-ghost magnetic" href="#catalogue" style="align-self:flex-start">Voir tout le catalogue</a>
+      </div>
+      <div class="deal-list" id="dealList"></div>
+    </div>
+  </section>
+
+  <!-- CATALOGUE -->
+  <section class="section catalogue" id="catalogue">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">Find your next game</span><h2 class="section-title" style="margin-top:1rem">Choisis ton <em>prochain monde.</em></h2></div><p>Des univers épiques, des défis intenses et des expériences inoubliables.</p></div>
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="Filtrer par catégorie"></div>
+        <div class="tools">
+          <label class="field"><span id="ic-search"></span><input type="search" id="search" placeholder="Rechercher un jeu…" aria-label="Rechercher un jeu"></label>
+          <label class="field"><select id="sort" aria-label="Trier"><option value="default">Trier par défaut</option><option value="promo">Meilleures promos</option><option value="asc">Prix croissant</option><option value="desc">Prix décroissant</option><option value="az">Nom A → Z</option></select></label>
+        </div>
+      </div>
+      <p class="result-count" id="count"></p>
+      <div class="grid" id="gameGrid"></div>
+      <div class="empty" id="empty"><h3>Aucun résultat</h3><p>Aucun jeu ne correspond à votre recherche.</p><button class="btn btn-ghost" id="reset" style="margin-top:1.5rem">Réinitialiser</button></div>
+    </div>
+  </section>
+
+  <!-- PLATEFORMES -->
+  <section class="section platform">
+    <div class="container platform-panel" data-reveal>
+      <div><span class="eyebrow">One community. Many worlds.</span><h2 class="section-title" style="margin-top:1rem">Ton setup.<br><em>Tes règles.</em></h2><p>Que tu joues sur PC ou console, trouve le jeu qui correspond à ton style.</p><a class="btn btn-primary btn-lg magnetic" href="#catalogue">Trouver mon jeu</a></div>
+      <div class="platform-visual" aria-hidden="true"><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="platform-symbol">Z<span>J</span></div><div class="platform-chip pc1">PC GAMING</div><div class="platform-chip pc2">PLAYSTATION</div><div class="platform-chip pc3">XBOX</div></div>
+    </div>
+  </section>
+
+  <!-- ATOUTS -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow">Why Zone de Jeux</span><h2 class="section-title" style="margin-top:1rem">Le jeu, <em>en mieux.</em></h2></div></div>
+      <div class="perks" data-reveal>
+        <div class="perk"><div class="perk-icon" data-ic="spark"></div><h3>Une sélection variée</h3><p>Action, aventure, sport, course et bien plus. Trouve ton prochain coup de cœur.</p></div>
+        <div class="perk"><div class="perk-icon" data-ic="bolt"></div><h3>Une expérience simple</h3><p>Explore les fiches, compare les jeux et ajoute tes favoris au panier.</p></div>
+        <div class="perk"><div class="perk-icon" data-ic="gift"></div><h3>Des offres régulières</h3><p>Des promotions sur une sélection de titres, mises à jour chaque semaine.</p></div>
+        <div class="perk"><div class="perk-icon" data-ic="pad"></div><h3>Pour tous les joueurs</h3><p>Une interface pensée pour les passionnés, sur ordinateur comme sur mobile.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container"><div class="news-box" data-reveal>
+      <span class="eyebrow">Projet portfolio</span>
+      <h2 class="section-title">Newsletter <em>inactive.</em></h2>
+      <p class="demo-only-notice">La newsletter n’est pas activée dans cette démo. Aucune adresse e-mail n’est demandée, collectée ou enregistrée.</p>
+    </div></div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/ScrollTrigger.min.js"></script><script src="assets/vendor/Flip.min.js"></script><script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/data.js"></script><script src="assets/js/locales.js"></script><script src="assets/js/app.js"></script>
+<script>
+  document.querySelectorAll("[data-ic]").forEach(e=>e.innerHTML=ZJ.svg(e.dataset.ic));
+  document.querySelectorAll(".arr").forEach(e=>e.outerHTML=ZJ.svg("up"));
+  document.getElementById("ic-search").outerHTML=ZJ.svg("search");
+</script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

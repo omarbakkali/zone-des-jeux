@@ -1,0 +1,30 @@
+ZONE DE JEUX - Guide
+====================
+
+STRUCTURE
+  public/   le site (HTML, CSS, JS, images)       -> servi tel quel
+  api/      fonctions serverless Vercel            -> /api/orders, /api/contact, /admin
+  lib/      code partagé (commandes, stockage)
+  server.js serveur LOCAL uniquement (npm start)
+
+EN LOCAL
+  1. Copiez .env.example en .env et mettez ADMIN_PASSWORD=un_mot_de_passe_long
+  2. npm start  ->  http://127.0.0.1:3000
+  3. Les commandes vont dans server-data/orders.jsonl ; liste sur /admin
+
+HEBERGER SUR VERCEL (via GitHub)
+  1. Poussez ce dossier sur GitHub (.env et server-data/ sont exclus par .gitignore).
+  2. vercel.com > Add New > Project > importez le repo. Ne changez rien (pas de build) > Deploy.
+  3. Projet > Storage (ou Marketplace) > Upstash > Redis > créez une base gratuite
+     et connectez-la au projet : Vercel ajoute KV_REST_API_URL et KV_REST_API_TOKEN.
+  4. Settings > Environment Variables : ADMIN_PASSWORD (obligatoire pour /admin),
+     ADMIN_USER (facultatif), RESEND_API_KEY / ORDER_NOTIFICATION_EMAIL / RESEND_FROM_EMAIL (facultatif).
+  5. Deployments > Redeploy (les variables ne s'appliquent qu'aux nouveaux déploiements).
+  6. Testez : passez une commande, puis ouvrez https://votre-site.vercel.app/admin
+
+AVANT MISE EN LIGNE REELLE
+  - public/robots.txt contient "Disallow: /" (site démo non indexé) : retirez-le pour être référencé.
+  - Remplacez l'image og-image par une URL absolue (https://votre-domaine/og-image.png) dans les <meta>.
+  - Pas de paiement en ligne : la commande est enregistrée, vous contactez le client.
+  - Si vous modifiez un prix dans public/assets/js/data.js, modifiez-le aussi dans lib/shop.js
+    puis lancez : npm test  (vérifie que les deux sont identiques).

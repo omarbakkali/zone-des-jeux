@@ -1,0 +1,11 @@
+{
+  "name": "zone-de-jeux",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Zone de Jeux — boutique gaming (site statique + API serverless)",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/check-catalog.js"
+  },
+  "engines": { "node": ">=18" }
+}

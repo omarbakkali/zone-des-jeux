@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Contact — Zone de Jeux</title>
+<meta name="description" content="Contactez Zone de Jeux : une question, un bug ou une suggestion ?">
+<meta property="og:type" content="website"><meta property="og:title" content="Contact — Zone de Jeux"><meta property="og:description" content="Contactez Zone de Jeux pour une question ou une suggestion."><meta property="og:image" content="og-image.png"><meta name="twitter:card" content="summary_large_image">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06070b">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add("anim");</script>
+</head>
+<body data-page="contact">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<div class="preloader" id="preloader" aria-hidden="true"><div class="preloader-logo"><span>ZONE</span> <span><b>DE</b></span> <span>JEUX</span></div><div class="preloader-bar"><i></i></div><div class="preloader-count">000</div></div>
+<div id="site-header"></div>
+<main id="main-content">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1 class="section-title ct-title"><span class="ln">Parlons</span> <em class="ln">jeux.</em></h1>
+      <p>Une question, un bug à signaler ou une suggestion ? Écrivez-nous à l’adresse de contact indiquée.</p>
+    </div>
+  </section>
+  <div class="container contact-layout">
+    <div>
+      <div class="info-cards">
+        <div class="info-card" data-reveal><div class="perk-icon" data-ic="pin"></div><div><small>Adresse</small><b>Quartier Wilaya, Tétouan 93000</b></div></div>
+        <a class="info-card" href="tel:+212771739224" data-reveal><div class="perk-icon" data-ic="phone"></div><div><small>Téléphone</small><b>+212 7 71 73 92 24</b></div></a>
+        <a class="info-card" href="mailto:obakkali241@gmail.com" data-reveal><div class="perk-icon" data-ic="mail"></div><div><small>Email</small><b>obakkali241@gmail.com</b></div></a>
+      </div>
+    </div>
+    <div class="form-card" data-reveal>
+      <form id="contactForm" novalidate>
+        <h2>Envoyez-nous un message</h2>
+        <p>Le formulaire montre le traitement côté serveur, mais aucun message n’est envoyé ni enregistré. Pour nous écrire, utilisez l’adresse e-mail ci-dessus.</p>
+        <div class="f-group"><input id="nom" name="nom" type="text" placeholder=" " autocomplete="name" required><label for="nom">Nom</label><span class="f-err"></span></div>
+        <div class="f-group"><input id="email" name="email" type="email" placeholder=" " autocomplete="email" required><label for="email">Email</label><span class="f-err"></span></div>
+        <div class="f-group"><textarea id="message" name="message" placeholder=" " required></textarea><label for="message">Message</label><span class="f-err"></span></div>
+        <div class="honeypot" aria-hidden="true"><label for="company">Société</label><input id="company" name="company" tabindex="-1" autocomplete="off"></div>
+        <p id="contactError" class="form-note" role="alert"></p>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">Envoyer le message</button>
+      </form>
+      <div class="f-success" id="success"><div class="tick" data-ic="check"></div><h3>Démo terminée</h3><p>Le serveur a validé le formulaire, puis a supprimé son contenu. Aucun message n’a été envoyé ou enregistré.</p><button class="btn btn-ghost" id="again">Tester à nouveau</button></div>
+    </div>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/ScrollTrigger.min.js"></script><script src="assets/vendor/Flip.min.js"></script><script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/data.js"></script><script src="assets/js/locales.js"></script><script src="assets/js/app.js"></script>
+<script src="assets/js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Demande de commande — Zone de Jeux</title>
+<meta name="description" content="Préparez une demande de commande de test Zone de Jeux; aucun paiement ni livraison n’est effectué.">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#06070b">
+<meta property="og:type" content="website"><meta property="og:title" content="Demande de commande — Zone de Jeux"><meta property="og:description" content="Envoyez une demande de commande de test à Zone de Jeux."><meta property="og:image" content="og-image.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="checkout">
+<a class="skip-link" href="#main-content">Aller au contenu</a>
+<div id="site-header"></div>
+<main id="main-content">
+  <section class="page-hero"><div class="container"><span class="eyebrow">Commande</span><h1 class="section-title">Finaliser <em>votre commande.</em></h1><p>Vérifiez votre panier, renseignez vos coordonnées et confirmez votre commande. Aucun paiement en ligne n’est demandé.</p></div></section>
+  <section class="container checkout-layout">
+    <form class="form-card checkout-form" id="checkoutForm">
+      <h2>Vos coordonnées</h2>
+      <div class="f-group"><input id="orderName" name="name" autocomplete="name" required minlength="2" maxlength="100" placeholder=" "><label for="orderName">Nom complet</label></div>
+      <div class="f-group"><input id="orderEmail" name="email" type="email" autocomplete="email" required maxlength="254" placeholder=" "><label for="orderEmail">Adresse e-mail</label></div>
+      <div class="f-group"><input id="orderPhone" name="phone" type="tel" autocomplete="tel" required minlength="7" maxlength="40" placeholder=" "><label for="orderPhone">Téléphone</label></div>
+      <div class="f-group"><textarea id="orderAddress" name="address" autocomplete="street-address" required minlength="8" maxlength="500" placeholder=" "></textarea><label for="orderAddress">Adresse</label></div>
+      <fieldset class="payment-options"><legend>Moyen de paiement souhaité</legend>
+        <label><input type="radio" name="payment" value="cash_on_delivery" checked> Paiement à la livraison</label>
+        <label><input type="radio" name="payment" value="bank_transfer"> Virement bancaire</label>
+      </fieldset>
+      <p class="note-small checkout-disclaimer">Le mode de paiement choisi est enregistré avec votre commande; aucun paiement n’est traité en ligne.</p>
+      <label class="terms-check"><input type="checkbox" name="terms" required><span>J’accepte les <a href="cgv.html">conditions de la commande de test</a> et confirme avoir lu la <a href="confidentialite.html">politique de confidentialité</a>.</span></label>
+      <p id="checkoutMessage" class="form-note" role="status" aria-live="polite"></p>
+      <button class="btn btn-primary btn-lg btn-block" type="submit">Confirmer la commande</button>
+    </form>
+    <aside class="form-card order-summary"><h2>Récapitulatif</h2><div id="checkoutItems"></div>
+      <form class="promo-form" id="checkoutPromo"><label class="sr-only" for="checkoutPromoCode">Code promo</label><input id="checkoutPromoCode" placeholder="Code promo" aria-label="Code promo"><button type="submit">Appliquer</button></form>
+      <div class="sum-row"><span>Sous-total</span><span id="orderSubtotal"></span></div>
+      <div class="sum-row disc" id="orderDiscount" hidden></div>
+      <div class="sum-row total"><span>Total</span><span id="orderTotal"></span></div>
+      <p class="note-small">Le panier reste dans le stockage local de ce navigateur jusqu’à ce que vous l’effaciez.</p>
+    </aside>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/data.js"></script><script src="assets/js/locales.js"></script><script src="assets/js/app.js"></script><script src="assets/js/checkout.js"></script>
+</body>
+</html>
